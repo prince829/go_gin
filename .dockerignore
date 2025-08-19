@@ -1,0 +1,14 @@
+# Ignore Git
+.git
+.gitignore
+
+# Ignore OS / editor files
+*.swp
+*.DS_Store
+
+# Ignore build artifacts
+bin/
+*.log
+
+# Ignore dependencies (we copy only go.mod + go.sum for caching)
+vendor/
